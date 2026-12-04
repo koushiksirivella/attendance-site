@@ -1,0 +1,1865 @@
+{
+  "attendanceRecords": [
+    {
+      "id": "att-1794384093519-std-bhanu",
+      "date": "2026-11-11",
+      "periodId": "p1",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "branch": "ECE",
+      "section": "A",
+      "className": "ECE - A",
+      "subjectName": "Regular Session",
+      "studentId": "std-bhanu",
+      "studentName": "Bhanu Prasad",
+      "rollNumber": "24ECE106",
+      "parentPhone": "9014250925",
+      "status": "absent",
+      "timestamp": "2026-11-11T08:01:33.519Z"
+    },
+    {
+      "id": "att-1794384056615-std-vamsi",
+      "date": "2026-11-11",
+      "periodId": "p1",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "branch": "ECE",
+      "section": "A",
+      "className": "ECE - A",
+      "subjectName": "Regular Session",
+      "studentId": "std-vamsi",
+      "studentName": "Vamsi Krishna",
+      "rollNumber": "25H75A0401",
+      "parentPhone": "9885385003",
+      "status": "absent",
+      "timestamp": "2026-11-11T08:00:56.615Z"
+    },
+    {
+      "id": "att-1794383946197-std-107",
+      "date": "2026-11-11",
+      "periodId": "p1",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "branch": "ECE",
+      "section": "A",
+      "className": "ECE - A",
+      "subjectName": "Regular Session",
+      "studentId": "std-107",
+      "studentName": "Kiran",
+      "rollNumber": "24ECE107",
+      "parentPhone": "9390472505",
+      "status": "absent",
+      "timestamp": "2026-11-11T07:59:06.197Z"
+    }
+  ],
+  "activeCalls": [
+    {
+      "id": "call-bg-1794380659380-76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "studentId": "76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "Mohan Rao",
+      "parentPhone": "9390472505",
+      "status": "speaking",
+      "startTime": 1794380659380,
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Raj (25H75A0406), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Raj (25H75A0406), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "12:34:19 pm"
+        }
+      ]
+    },
+    {
+      "id": "call-bg-1794387737785-9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "status": "speaking",
+      "startTime": 1794387737785,
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Vamsi Krishna Bellamkonda (25H75A0401), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "02:32:17 pm"
+        }
+      ]
+    }
+  ],
+  "conversations": [
+    {
+      "id": "call-rec-1794387715191",
+      "callTimestamp": "11/11/2026, 2:31:55 pm",
+      "studentId": "bhanu-prasad-79cbf3d6",
+      "studentName": "Bhanu Prasad",
+      "rollNumber": "24ECE106",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "Subbarao",
+      "parentPhone": "9014250925",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Bhanu Prasad (24ECE106), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Bhanu Prasad (24ECE106), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "02:31:43 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "02:31:50 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "02:31:52 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794387609745",
+      "callTimestamp": "11/11/2026, 2:30:09 pm",
+      "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Vamsi Krishna Bellamkonda (25H75A0401), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "02:29:57 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "02:30:05 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "02:30:07 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794384105746",
+      "callTimestamp": "11/11/2026, 1:31:45 pm",
+      "studentId": "std-bhanu",
+      "studentName": "Bhanu Prasad",
+      "rollNumber": "24ECE106",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "Subbarao",
+      "parentPhone": "9014250925",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Bhanu Prasad (24ECE106), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Bhanu Prasad (24ECE106), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "01:31:33 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "01:31:41 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "01:31:43 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794384068693",
+      "callTimestamp": "11/11/2026, 1:31:08 pm",
+      "studentId": "std-vamsi",
+      "studentName": "Vamsi Krishna",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "Sailaja",
+      "parentPhone": "9885385003",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Vamsi Krishna (25H75A0401), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Vamsi Krishna (25H75A0401), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "01:30:56 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "01:31:04 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "01:31:06 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794383958597",
+      "callTimestamp": "11/11/2026, 1:29:18 pm",
+      "studentId": "std-107",
+      "studentName": "Kiran",
+      "rollNumber": "24ECE107",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "Kiran Kumar",
+      "parentPhone": "9390472505",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Kiran (24ECE107), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Kiran (24ECE107), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "01:29:06 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "01:29:13 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "01:29:16 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794383390428",
+      "callTimestamp": "11/11/2026, 1:19:50 pm",
+      "studentId": "76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "Father",
+      "parentPhone": "9390472505",
+      "durationSeconds": 25,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Raj (25H75A0406), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Raj (25H75A0406), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "01:19:37 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "01:19:45 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "01:19:47 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794383366011",
+      "callTimestamp": "11/11/2026, 1:19:26 pm",
+      "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "durationSeconds": 25,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Vamsi Krishna Bellamkonda (25H75A0401), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "01:19:12 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "01:19:21 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "01:19:23 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794383359977",
+      "callTimestamp": "11/11/2026, 1:19:19 pm",
+      "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "durationSeconds": 27,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Vamsi Krishna Bellamkonda (25H75A0401), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "01:19:05 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "01:19:15 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "01:19:17 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794382831933",
+      "callTimestamp": "11/11/2026, 1:10:31 pm",
+      "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Vamsi Krishna Bellamkonda (25H75A0401), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "01:10:19 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "01:10:27 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "01:10:29 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794382225891",
+      "callTimestamp": "11/11/2026, 1:00:25 pm",
+      "studentId": "bhanu-prasad-79cbf3d6",
+      "studentName": "Bhanu Prasad",
+      "rollNumber": "24ECE106",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "Subbarao",
+      "parentPhone": "9390472505",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Bhanu Prasad (24ECE106), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Bhanu Prasad (24ECE106), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "01:00:13 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "01:00:21 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "01:00:23 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794382202630",
+      "callTimestamp": "11/11/2026, 1:00:02 pm",
+      "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "SAILAJA",
+      "parentPhone": "9390472505",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Vamsi Krishna Bellamkonda (25H75A0401), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "12:59:50 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "12:59:58 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "01:00:00 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794381943637",
+      "callTimestamp": "11/11/2026, 12:55:43 pm",
+      "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Vamsi Krishna Bellamkonda (25H75A0401), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "12:55:31 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "12:55:39 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "12:55:41 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794381937988",
+      "callTimestamp": "11/11/2026, 12:55:37 pm",
+      "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Vamsi Krishna Bellamkonda (25H75A0401), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "12:55:25 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "12:55:33 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "12:55:35 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794381657174",
+      "callTimestamp": "11/11/2026, 12:50:57 pm",
+      "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Vamsi Krishna Bellamkonda (25H75A0401), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "12:50:45 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "12:50:52 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "12:50:54 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794381655452",
+      "callTimestamp": "11/11/2026, 12:50:55 pm",
+      "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Vamsi Krishna Bellamkonda (25H75A0401), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "12:50:43 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "12:50:50 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "12:50:52 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794381655224",
+      "callTimestamp": "11/11/2026, 12:50:55 pm",
+      "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Vamsi Krishna Bellamkonda (25H75A0401), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "12:50:43 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "12:50:50 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "12:50:52 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794380779298",
+      "callTimestamp": "11/11/2026, 12:36:19 pm",
+      "studentId": "76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "Mohan Rao",
+      "parentPhone": "9390472505",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Raj (25H75A0406), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Raj (25H75A0406), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "12:36:07 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "12:36:14 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "12:36:16 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794380703366",
+      "callTimestamp": "11/11/2026, 12:35:03 pm",
+      "studentId": "76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "Mohan Rao",
+      "parentPhone": "9390472505",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Raj (25H75A0406), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Raj (25H75A0406), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "12:34:51 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "12:34:58 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "12:35:00 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794380579352",
+      "callTimestamp": "11/11/2026, 12:32:59 pm",
+      "studentId": "76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "Mohan Rao (Raj Parent)",
+      "parentPhone": "9390472505",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Raj (25H75A0406), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Raj (25H75A0406), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "12:32:47 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "12:32:54 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "12:32:56 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794380486919",
+      "callTimestamp": "11/11/2026, 12:31:26 pm",
+      "studentId": "76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "Mohan Rao (Raj Parent)",
+      "parentPhone": "9390472505",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Raj (25H75A0406), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Raj (25H75A0406), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "12:31:14 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "12:31:22 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "12:31:24 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794380374995",
+      "callTimestamp": "11/11/2026, 12:29:34 pm",
+      "studentId": "76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "Mohan Rao (Raj Parent)",
+      "parentPhone": "9390472505",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Raj (25H75A0406), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Raj (25H75A0406), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "12:29:22 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "12:29:30 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "12:29:32 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794380022367",
+      "callTimestamp": "11/11/2026, 12:23:42 pm",
+      "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "SAILAJA (Mother)",
+      "parentPhone": "9390472505",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Vamsi Krishna Bellamkonda (25H75A0401), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "12:23:30 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "12:23:37 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "12:23:39 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794380021430",
+      "callTimestamp": "11/11/2026, 12:23:41 pm",
+      "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "SAILAJA (Mother)",
+      "parentPhone": "9390472505",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Vamsi Krishna Bellamkonda (25H75A0401), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "12:23:29 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "12:23:36 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "12:23:38 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794380020503",
+      "callTimestamp": "11/11/2026, 12:23:40 pm",
+      "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "SAILAJA (Mother)",
+      "parentPhone": "9390472505",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Vamsi Krishna Bellamkonda (25H75A0401), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "12:23:28 pm"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "12:23:35 pm"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "12:23:37 pm"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794378035329",
+      "callTimestamp": "11/11/2026, 11:50:35 am",
+      "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "SAILAJA (Mother)",
+      "parentPhone": "9390472505",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Vamsi Krishna Bellamkonda (25H75A0401), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "11:50:23 am"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "11:50:30 am"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "11:50:32 am"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794378000738",
+      "callTimestamp": "11/11/2026, 11:50:00 am",
+      "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "SAILAJA (Mother)",
+      "parentPhone": "9390472505",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Vamsi Krishna Bellamkonda (25H75A0401), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "11:49:48 am"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "11:49:56 am"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "11:49:58 am"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794377759677",
+      "callTimestamp": "11/11/2026, 11:45:59 am",
+      "studentId": "76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "Mohan Rao (Raj Parent)",
+      "parentPhone": "9390472505",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Raj (25H75A0406), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Raj (25H75A0406), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "11:45:47 am"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "11:45:55 am"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "11:45:57 am"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-1794339059581",
+      "callTimestamp": "11/11/2026, 1:00:59 am",
+      "studentId": "76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "Mohan Rao (Raj Parent)",
+      "parentPhone": "8976463347",
+      "durationSeconds": 24,
+      "status": "completed",
+      "turns": [
+        {
+          "id": "turn-ai-01",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Raj (25H75A0406), తరగతి ECE - A, Morning Session కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Raj (25H75A0406), class ECE - A, was absent for Morning Session (09:00 AM - 10:00 AM). Could you please tell us why your son is absent?",
+          "timestamp": "01:00:47 am"
+        },
+        {
+          "id": "turn-p-01",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+          "englishText": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+          "timestamp": "01:00:55 am"
+        },
+        {
+          "id": "turn-ai-02",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, ట్రాన్సిట్ ఆలస్యం రికార్డ్ చేశాము. అతను కాలేజీకి చేరుకోగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to report to his class teacher immediately upon arrival to get a late-entry slip. Thank you.",
+          "timestamp": "01:00:57 am"
+        }
+      ],
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు వేరే వాహనంలో వస్తున్నాడు, కొద్దిసేపట్లో కాలేజీకి చేరుకుంటాడు.",
+      "reasonSummaryEnglish": "He left home in the morning but missed the bus. He is traveling by another vehicle now and will arrive shortly.",
+      "notes": "Recorded automatically by Backend AI Voice Engine."
+    },
+    {
+      "id": "call-rec-101",
+      "callTimestamp": "2026-11-11 09:15 AM",
+      "studentId": "76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "Mohan Rao (Raj Parent)",
+      "parentPhone": "8976463347",
+      "durationSeconds": 46,
+      "status": "completed",
+      "reasonCategory": "health",
+      "reasonSummaryTelugu": "రాత్రి నుంచి తీవ్రమైన జ్వరం వచ్చింది, విశ్రాంతి తీసుకుంటున్నాడు.",
+      "reasonSummaryEnglish": "High fever since last night, taking rest at home.",
+      "notes": "Outbound AI Call from 8976463347 to Parent (8976463347). Medical leave noted.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Raj (25H75A0406), తరగతి ECE - A కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Raj (25H75A0406), class ECE - A, did not attend college. Could you tell us why your son is absent?",
+          "timestamp": "09:15:04 AM"
+        },
+        {
+          "id": "t2",
+          "speaker": "parent",
+          "teluguText": "నమస్కారం అండి, అతనికి రాత్రి నుంచి చాలా జ్వరం వచ్చింది. అందుకే ఈరోజు కాలేజీకి పంపలేదు.",
+          "englishText": "Hello, he had high fever since last night. That is why I kept him at home today.",
+          "timestamp": "09:15:18 AM"
+        },
+        {
+          "id": "t3",
+          "speaker": "ai",
+          "teluguText": "అయ్యో, అవునా అండి. అతనికి బాగా విశ్రాంతి ఇవ్వండి. రేపు అతను కాలేజీకి వచ్చేటప్పుడు లీవ్ లెటర్ పంపించండి. కారణం సిస్టమ్‌లో రికార్డ్ చేశాము. ధన్యవాదాలు.",
+          "englishText": "We understand. Please ensure he rests well. Kindly have him bring a leave letter tomorrow. We have recorded medical leave. Thank you.",
+          "timestamp": "09:15:32 AM"
+        },
+        {
+          "id": "t4",
+          "speaker": "parent",
+          "teluguText": "సరే అండి, రేపు తప్పకుండా పంపిస్తాను. థాంక్యూ.",
+          "englishText": "Sure, I will definitely send it tomorrow. Thank you.",
+          "timestamp": "09:15:42 AM"
+        }
+      ]
+    },
+    {
+      "id": "call-rec-102",
+      "callTimestamp": "2026-11-10 10:20 AM",
+      "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "periodName": "Morning Session",
+      "periodTiming": "09:00 AM - 10:00 AM",
+      "parentName": "SAILAJA (Mother)",
+      "parentPhone": "9885385003",
+      "durationSeconds": 38,
+      "status": "completed",
+      "reasonCategory": "transit",
+      "reasonSummaryTelugu": "కాలేజ్ బస్సు మిస్ అయింది, ఆటోలో వస్తున్నాడు.",
+      "reasonSummaryEnglish": "Missed college bus, arriving late by auto.",
+      "notes": "Outbound AI Call from 8976463347. Permitted to attend next period onwards.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "ai",
+          "teluguText": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ (MIC College of Technology) నుండి మాట్లాడుతున్నాము. ఈరోజు మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401), తరగతి ECE - A కి కాలేజీకి రాలేదు. ఎందుకు మీ అబ్బాయి ఆబ్సెంట్ అయ్యారు? కారణం చెప్పగలరా అండి?",
+          "englishText": "Hello, we are calling from MIC College of Technology. Today your son Vamsi Krishna Bellamkonda (25H75A0401) was absent for class ECE - A. Could you please let us know the reason?",
+          "timestamp": "10:20:02 AM"
+        },
+        {
+          "id": "t2",
+          "speaker": "parent",
+          "teluguText": "అతను ఉదయమే బయల్దేరాడు అండి, కానీ కాలేజ్ బస్సు మిస్ అయింది. ఇప్పుడు ఆటోలో కాలేజీకి వస్తున్నాడు, కొద్దిసేపట్లో చేరుకుంటాడు.",
+          "englishText": "He left in the morning, but missed the college bus. He is traveling by auto now and will arrive shortly.",
+          "timestamp": "10:20:16 AM"
+        },
+        {
+          "id": "t3",
+          "speaker": "ai",
+          "teluguText": "సరేనండి, కారణం నమోదు చేశాము. అతను కాలేజీకి రాగానే క్లాస్ టీచర్‌ను కలిసి లేట్ ఎంట్రీ పర్మిషన్ స్లిప్ తీసుకోమనండి. ధన్యవాదాలు.",
+          "englishText": "Noted transit delay. Advise him to meet his class teacher for late-entry permission as soon as he arrives. Thank you.",
+          "timestamp": "10:20:30 AM"
+        }
+      ]
+    }
+  ],
+  "alerts": [
+    {
+      "id": "notif-1794387737784-9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "timestamp": "02:32:17 pm",
+      "createdAt": "2026-11-11T09:02:17.785Z",
+      "sentAt": "2026-11-11T09:02:17.785Z",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "SENT",
+      "message": "⚠️ ATTENDANCE NOTIFICATION ⚠️\n\nThis person was absent today at this time\n\n👤 Student: Vamsi Krishna Bellamkonda (25H75A0401)\n🏫 College: MIC College of Technology\n🏫 Class: ECE - A\n📅 Date: 2026-11-11\n⏰ Time: 02:32 PM\n📌 Status: ABSENT (MARKED_ABSENT)\n\n_MIC College of Technology - Smart Attendance Automation_",
+      "actionType": "MARKED_ABSENT",
+      "voicePrompt": "Attendance Alert: This person, Vamsi Krishna Bellamkonda, was absent today at this time from MIC College of Technology, 02:32 PM.",
+      "voiceTelugu": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి మాట్లాడుతున్నాము. మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401) ఈరోజు (2026-11-11) సమయం 02:32 PM కి ఆబ్సెంట్ అయ్యారు."
+    },
+    {
+      "id": "notif-1794387703143-bhanu-prasad-79cbf3d6",
+      "timestamp": "02:31:43 pm",
+      "createdAt": "2026-11-11T09:01:43.143Z",
+      "sentAt": "2026-11-11T09:01:43.143Z",
+      "studentName": "Bhanu Prasad",
+      "rollNumber": "24ECE106",
+      "className": "ECE - A",
+      "parentName": "Subbarao",
+      "parentPhone": "9014250925",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "SENT",
+      "message": "⚠️ ATTENDANCE NOTIFICATION ⚠️\n\nThis person was absent today at this time\n\n👤 Student: Bhanu Prasad (24ECE106)\n🏫 College: MIC College of Technology\n🏫 Class: ECE - A\n📅 Date: 2026-11-11\n⏰ Time: 02:31 PM\n📌 Status: ABSENT (MARKED_ABSENT)\n\n_MIC College of Technology - Smart Attendance Automation_",
+      "actionType": "MARKED_ABSENT",
+      "voicePrompt": "Attendance Alert: This person, Bhanu Prasad, was absent today at this time from MIC College of Technology, 02:31 PM.",
+      "voiceTelugu": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి మాట్లాడుతున్నాము. మీ అబ్బాయి Bhanu Prasad (24ECE106) ఈరోజు (2026-11-11) సమయం 02:31 PM కి ఆబ్సెంట్ అయ్యారు."
+    },
+    {
+      "id": "notif-1794387597662-9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "timestamp": "02:29:57 pm",
+      "createdAt": "2026-11-11T08:59:57.663Z",
+      "sentAt": "2026-11-11T08:59:57.663Z",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "SENT",
+      "message": "⚠️ ATTENDANCE NOTIFICATION ⚠️\n\nThis person was absent today at this time\n\n👤 Student: Vamsi Krishna Bellamkonda (25H75A0401)\n🏫 College: MIC College of Technology\n🏫 Class: ECE - A\n📅 Date: 2026-11-11\n⏰ Time: 02:29 PM\n📌 Status: ABSENT (MARKED_ABSENT)\n\n_MIC College of Technology - Smart Attendance Automation_",
+      "actionType": "MARKED_ABSENT",
+      "voicePrompt": "Attendance Alert: This person, Vamsi Krishna Bellamkonda, was absent today at this time from MIC College of Technology, 02:29 PM.",
+      "voiceTelugu": "నమస్కారం అండి, మేము MIC కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి మాట్లాడుతున్నాము. మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401) ఈరోజు (2026-11-11) సమయం 02:29 PM కి ఆబ్సెంట్ అయ్యారు."
+    },
+    {
+      "id": "alt-1794384093522-std-bhanu",
+      "timestamp": "01:31:33 pm",
+      "studentName": "Bhanu Prasad",
+      "rollNumber": "24ECE106",
+      "className": "ECE - A",
+      "parentPhone": "9014250925",
+      "channel": "SMS & WhatsApp",
+      "status": "delivered",
+      "message": "MIC COLLEGE ATTENDANCE ALERT: This person was absent today at this time. Student: Bhanu Prasad (24ECE106), Morning Session (09:00 AM - 10:00 AM). WhatsApp & Voice Alert sent to +91 9014250925."
+    },
+    {
+      "id": "alt-1794384056644-std-vamsi",
+      "timestamp": "01:30:56 pm",
+      "studentName": "Vamsi Krishna",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "parentPhone": "9885385003",
+      "channel": "SMS & WhatsApp",
+      "status": "delivered",
+      "message": "MIC COLLEGE ATTENDANCE ALERT: This person was absent today at this time. Student: Vamsi Krishna (25H75A0401), Morning Session (09:00 AM - 10:00 AM). WhatsApp & Voice Alert sent to +91 9885385003."
+    },
+    {
+      "id": "alt-1794383946208-std-107",
+      "timestamp": "01:29:06 pm",
+      "studentName": "Kiran",
+      "rollNumber": "24ECE107",
+      "className": "ECE - A",
+      "parentPhone": "9390472505",
+      "channel": "SMS & WhatsApp",
+      "status": "delivered",
+      "message": "MIC COLLEGE ATTENDANCE ALERT: This person was absent today at this time. Student: Kiran (24ECE107), Morning Session (09:00 AM - 10:00 AM). WhatsApp & Voice Alert sent to +91 9390472505."
+    },
+    {
+      "id": "notif-1794383377923-76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "timestamp": "01:19:37 pm",
+      "createdAt": "2026-11-11T07:49:37.924Z",
+      "sentAt": "2026-11-11T07:49:37.924Z",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "parentName": "Father",
+      "parentPhone": "9390472505",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "DELIVERED",
+      "message": "⚠️ ATTENDANCE NOTIFICATION ⚠️\n\nThis person was absent today at this time\n\n👤 Student: Raj (25H75A0406)\n🏫 Class: ECE - A\n📅 Date: 2026-11-11\n⏰ Time: 01:19 PM\n📌 Status: ABSENT (MARKED_ABSENT)\n\nCollege Smart Attendance Automation",
+      "actionType": "MARKED_ABSENT",
+      "voicePrompt": "Attendance Alert: This person, Raj, was absent today at this time, 01:19 PM.",
+      "voiceTelugu": "నమస్కారం అండి. కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి హెచ్చరిక. మీ అబ్బాయి Raj (25H75A0406) ఈరోజు (2026-11-11) సమయం 01:19 PM కి ఆబ్సెంట్ అయ్యారు."
+    },
+    {
+      "id": "notif-1794383352884-9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "timestamp": "01:19:12 pm",
+      "createdAt": "2026-11-11T07:49:12.884Z",
+      "sentAt": "2026-11-11T07:49:12.884Z",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "DELIVERED",
+      "message": "⚠️ ATTENDANCE NOTIFICATION ⚠️\n\nThis person was absent today at this time\n\n👤 Student: Vamsi Krishna Bellamkonda (25H75A0401)\n🏫 Class: ECE - A\n📅 Date: 2026-11-11\n⏰ Time: 01:19 PM\n📌 Status: ABSENT (MARKED_ABSENT)\n\nCollege Smart Attendance Automation",
+      "actionType": "MARKED_ABSENT",
+      "voicePrompt": "Attendance Alert: This person, Vamsi Krishna Bellamkonda, was absent today at this time, 01:19 PM.",
+      "voiceTelugu": "నమస్కారం అండి. కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి హెచ్చరిక. మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401) ఈరోజు (2026-11-11) సమయం 01:19 PM కి ఆబ్సెంట్ అయ్యారు."
+    },
+    {
+      "id": "notif-1794383345366-9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "timestamp": "01:19:05 pm",
+      "createdAt": "2026-11-11T07:49:05.367Z",
+      "sentAt": "2026-11-11T07:49:05.367Z",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "DELIVERED",
+      "message": "⚠️ ATTENDANCE NOTIFICATION ⚠️\n\nThis person was absent today at this time\n\n👤 Student: Vamsi Krishna Bellamkonda (25H75A0401)\n🏫 Class: ECE - A\n📅 Date: 2026-11-11\n⏰ Time: 01:18 PM\n📌 Status: ABSENT (MARKED_ABSENT)\n\nCollege Smart Attendance Automation",
+      "actionType": "MARKED_ABSENT",
+      "voicePrompt": "Attendance Alert: This person, Vamsi Krishna Bellamkonda, was absent today at this time, 01:18 PM.",
+      "voiceTelugu": "నమస్కారం అండి. కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి హెచ్చరిక. మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401) ఈరోజు (2026-11-11) సమయం 01:18 PM కి ఆబ్సెంట్ అయ్యారు."
+    },
+    {
+      "id": "notif-1794382819863-9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "timestamp": "01:10:19 pm",
+      "createdAt": "2026-11-11T07:40:19.865Z",
+      "sentAt": "2026-11-11T07:40:19.865Z",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "DELIVERED",
+      "message": "⚠️ ATTENDANCE NOTIFICATION ⚠️\n\nThis person was absent today at this time\n\n👤 Student: Vamsi Krishna Bellamkonda (25H75A0401)\n🏫 Class: ECE - A\n📅 Date: 2026-11-11\n⏰ Time: 01:10 PM\n📌 Status: ABSENT (MARKED_ABSENT)\n\nCollege Smart Attendance Automation",
+      "actionType": "MARKED_ABSENT",
+      "voicePrompt": "Attendance Alert: This person, Vamsi Krishna Bellamkonda, was absent today at this time, 01:10 PM.",
+      "voiceTelugu": "నమస్కారం అండి. కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి హెచ్చరిక. మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401) ఈరోజు (2026-11-11) సమయం 01:10 PM కి ఆబ్సెంట్ అయ్యారు."
+    },
+    {
+      "id": "notif-1794382213843-bhanu-prasad-79cbf3d6",
+      "timestamp": "01:00:13 pm",
+      "createdAt": "2026-11-11T07:30:13.844Z",
+      "sentAt": "2026-11-11T07:30:13.844Z",
+      "studentName": "Bhanu Prasad",
+      "rollNumber": "24ECE106",
+      "className": "ECE - A",
+      "parentName": "Subbarao",
+      "parentPhone": "9390472505",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "DELIVERED",
+      "message": "⚠️ ATTENDANCE NOTIFICATION ⚠️\n\nThis person was absent today at this time\n\n👤 Student: Bhanu Prasad (24ECE106)\n🏫 Class: ECE - A\n📅 Date: 2026-11-11\n⏰ Time: 01:00 PM\n📌 Status: ABSENT (EDITED_TO_ABSENT)\n\nCollege Smart Attendance Automation",
+      "actionType": "EDITED_TO_ABSENT",
+      "voicePrompt": "Attendance Alert: This person, Bhanu Prasad, was absent today at this time, 01:00 PM.",
+      "voiceTelugu": "నమస్కారం అండి. కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి హెచ్చరిక. మీ అబ్బాయి Bhanu Prasad (24ECE106) ఈరోజు (2026-11-11) సమయం 01:00 PM కి ఆబ్సెంట్ అయ్యారు."
+    },
+    {
+      "id": "notif-1794382190582-9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "timestamp": "12:59:50 pm",
+      "createdAt": "2026-11-11T07:29:50.583Z",
+      "sentAt": "2026-11-11T07:29:50.583Z",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "parentName": "SAILAJA",
+      "parentPhone": "9390472505",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "DELIVERED",
+      "message": "⚠️ ATTENDANCE NOTIFICATION ⚠️\n\nThis person was absent today at this time\n\n👤 Student: Vamsi Krishna Bellamkonda (25H75A0401)\n🏫 Class: ECE - A\n📅 Date: 2026-11-11\n⏰ Time: 12:59 PM\n📌 Status: ABSENT (MARKED_ABSENT)\n\nCollege Smart Attendance Automation",
+      "actionType": "MARKED_ABSENT",
+      "voicePrompt": "Attendance Alert: This person, Vamsi Krishna Bellamkonda, was absent today at this time, 12:59 PM.",
+      "voiceTelugu": "నమస్కారం అండి. కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి హెచ్చరిక. మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401) ఈరోజు (2026-11-11) సమయం 12:59 PM కి ఆబ్సెంట్ అయ్యారు."
+    },
+    {
+      "id": "notif-1794381931494-9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "timestamp": "12:55:31 pm",
+      "createdAt": "2026-11-11T07:25:31.494Z",
+      "sentAt": "2026-11-11T07:25:31.494Z",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "DELIVERED",
+      "message": "⚠️ ATTENDANCE NOTIFICATION ⚠️\n\nThis person was absent today at this time\n\n👤 Student: Vamsi Krishna Bellamkonda (25H75A0401)\n🏫 Class: ECE - A\n📅 Date: 2026-11-11\n⏰ Time: 12:55 PM\n📌 Status: ABSENT (MARKED_ABSENT)\n\nCollege Smart Attendance Automation",
+      "actionType": "MARKED_ABSENT",
+      "voicePrompt": "Attendance Alert: This person, Vamsi Krishna Bellamkonda, was absent today at this time, 12:55 PM.",
+      "voiceTelugu": "నమస్కారం అండి. కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి హెచ్చరిక. మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401) ఈరోజు (2026-11-11) సమయం 12:55 PM కి ఆబ్సెంట్ అయ్యారు."
+    },
+    {
+      "id": "notif-1794381925825-9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "timestamp": "12:55:25 pm",
+      "createdAt": "2026-11-11T07:25:25.846Z",
+      "sentAt": "2026-11-11T07:25:25.846Z",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "DELIVERED",
+      "message": "⚠️ ATTENDANCE NOTIFICATION ⚠️\n\nThis person was absent today at this time\n\n👤 Student: Vamsi Krishna Bellamkonda (25H75A0401)\n🏫 Class: ECE - A\n📅 Date: 2026-11-11\n⏰ Time: 12:55 PM\n📌 Status: ABSENT (MARKED_ABSENT)\n\nCollege Smart Attendance Automation",
+      "actionType": "MARKED_ABSENT",
+      "voicePrompt": "Attendance Alert: This person, Vamsi Krishna Bellamkonda, was absent today at this time, 12:55 PM.",
+      "voiceTelugu": "నమస్కారం అండి. కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి హెచ్చరిక. మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401) ఈరోజు (2026-11-11) సమయం 12:55 PM కి ఆబ్సెంట్ అయ్యారు."
+    },
+    {
+      "id": "notif-1794381645065-9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "timestamp": "12:50:45 pm",
+      "createdAt": "2026-11-11T07:20:45.066Z",
+      "sentAt": "2026-11-11T07:20:45.066Z",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "DELIVERED",
+      "message": "⚠️ *ATTENDANCE NOTIFICATION* ⚠️\n\n*This person was absent today at this time*\n\n👤 *Student:* Vamsi Krishna Bellamkonda (25H75A0401)\n🏫 *Class:* ECE - A\n📅 *Date:* 2026-11-11\n⏰ *Time:* 12:50 PM\n📌 *Status:* ABSENT (MARKED_ABSENT)\n\n_College Smart Attendance Automation_",
+      "actionType": "MARKED_ABSENT",
+      "voicePrompt": "Attendance Alert: This person, Vamsi Krishna Bellamkonda, was absent today at this time, 12:50 PM.",
+      "voiceTelugu": "నమస్కారం అండి. కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి హెచ్చరిక. మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401) ఈరోజు (2026-11-11) సమయం 12:50 PM కి ఆబ్సెంట్ అయ్యారు."
+    },
+    {
+      "id": "notif-1794381643335-9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "timestamp": "12:50:43 pm",
+      "createdAt": "2026-11-11T07:20:43.336Z",
+      "sentAt": "2026-11-11T07:20:43.336Z",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "DELIVERED",
+      "message": "⚠️ *ATTENDANCE NOTIFICATION* ⚠️\n\n*This person was absent today at this time*\n\n👤 *Student:* Vamsi Krishna Bellamkonda (25H75A0401)\n🏫 *Class:* ECE - A\n📅 *Date:* 2026-11-11\n⏰ *Time:* 12:50 PM\n📌 *Status:* ABSENT (MARKED_ABSENT)\n\n_College Smart Attendance Automation_",
+      "actionType": "MARKED_ABSENT",
+      "voicePrompt": "Attendance Alert: This person, Vamsi Krishna Bellamkonda, was absent today at this time, 12:50 PM.",
+      "voiceTelugu": "నమస్కారం అండి. కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి హెచ్చరిక. మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401) ఈరోజు (2026-11-11) సమయం 12:50 PM కి ఆబ్సెంట్ అయ్యారు."
+    },
+    {
+      "id": "notif-1794381643101-9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "timestamp": "12:50:43 pm",
+      "createdAt": "2026-11-11T07:20:43.114Z",
+      "sentAt": "2026-11-11T07:20:43.114Z",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "parentName": "SAILAJA",
+      "parentPhone": "9885385003",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "DELIVERED",
+      "message": "⚠️ *ATTENDANCE NOTIFICATION* ⚠️\n\n*This person was absent today at this time*\n\n👤 *Student:* Vamsi Krishna Bellamkonda (25H75A0401)\n🏫 *Class:* ECE - A\n📅 *Date:* 2026-11-11\n⏰ *Time:* 12:50 PM\n📌 *Status:* ABSENT (MARKED_ABSENT)\n\n_College Smart Attendance Automation_",
+      "actionType": "MARKED_ABSENT",
+      "voicePrompt": "Attendance Alert: This person, Vamsi Krishna Bellamkonda, was absent today at this time, 12:50 PM.",
+      "voiceTelugu": "నమస్కారం అండి. కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి హెచ్చరిక. మీ అబ్బాయి Vamsi Krishna Bellamkonda (25H75A0401) ఈరోజు (2026-11-11) సమయం 12:50 PM కి ఆబ్సెంట్ అయ్యారు."
+    },
+    {
+      "id": "notif-1794380767267-76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "timestamp": "12:36:07 pm",
+      "createdAt": "2026-11-11T07:06:07.269Z",
+      "sentAt": "2026-11-11T07:06:07.269Z",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "parentName": "Mohan Rao",
+      "parentPhone": "9390472505",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "DELIVERED",
+      "message": "⚠️ *ATTENDANCE NOTIFICATION* ⚠️\n\n*This person was absent today at this time*\n\n👤 *Student:* Raj (25H75A0406)\n🏫 *Class:* ECE - A\n📅 *Date:* 2026-11-11\n⏰ *Time:* 12:35 PM\n📌 *Status:* ABSENT (EDITED_TO_ABSENT)\n\n_College Smart Attendance Automation_",
+      "actionType": "EDITED_TO_ABSENT",
+      "voicePrompt": "Attendance Alert: This person, Raj, was absent today at this time, 12:35 PM.",
+      "voiceTelugu": "నమస్కారం అండి. కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి హెచ్చరిక. మీ అబ్బాయి Raj (25H75A0406) ఈరోజు (2026-11-11) సమయం 12:35 PM కి ఆబ్సెంట్ అయ్యారు."
+    },
+    {
+      "id": "notif-1794380691324-76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "timestamp": "12:34:51 pm",
+      "createdAt": "2026-11-11T07:04:51.326Z",
+      "sentAt": "2026-11-11T07:04:51.326Z",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "parentName": "Mohan Rao",
+      "parentPhone": "9390472505",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "DELIVERED",
+      "message": "Your son Raj is absent today, 2026-11-11.",
+      "actionType": "EDITED_TO_ABSENT",
+      "voicePrompt": "Attendance Alert: Your son Raj (25H75A0406) is absent today, 2026-11-11.",
+      "voiceTelugu": "నమస్కారం అండి. కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి హెచ్చరిక. మీ అబ్బాయి Raj (25H75A0406) ఈరోజు (2026-11-11) ఆబ్సెంట్ అయ్యారు."
+    },
+    {
+      "id": "notif-1794380659377-76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "timestamp": "12:34:19 pm",
+      "createdAt": "2026-11-11T07:04:19.379Z",
+      "sentAt": "2026-11-11T07:04:19.379Z",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "parentName": "Mohan Rao",
+      "parentPhone": "9390472505",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "DELIVERED",
+      "message": "Your son Raj is absent today, 2026-11-11.",
+      "actionType": "MARKED_ABSENT",
+      "voicePrompt": "Attendance Alert: Your son Raj (25H75A0406) is absent today, 2026-11-11.",
+      "voiceTelugu": "నమస్కారం అండి. కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి హెచ్చరిక. మీ అబ్బాయి Raj (25H75A0406) ఈరోజు (2026-11-11) ఆబ్సెంట్ అయ్యారు."
+    },
+    {
+      "id": "notif-1794380567316-76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "timestamp": "12:32:47 pm",
+      "createdAt": "2026-11-11T07:02:47.318Z",
+      "sentAt": "2026-11-11T07:02:47.318Z",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "parentName": "Mohan Rao (Raj Parent)",
+      "parentPhone": "9390472505",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "DELIVERED",
+      "message": "⚠️ *ATTENDANCE NOTIFICATION* ⚠️\n\n*This person was absent today at this time*\n\n👤 *Student:* Raj (25H75A0406)\n🏫 *Class:* ECE - A\n📅 *Date:* 2026-11-11\n⏰ *Time:* 12:32 PM\n📌 *Status:* ABSENT (MARKED_ABSENT)\n\n_College Smart Attendance Automation_",
+      "actionType": "MARKED_ABSENT",
+      "voicePrompt": "Attendance Alert: This person, Raj, was absent today at this time, 12:32 PM.",
+      "voiceTelugu": "నమస్కారం అండి. కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి హెచ్చరిక. మీ అబ్బాయి Raj (25H75A0406) ఈరోజు (2026-11-11) సమయం 12:32 PM కి ఆబ్సెంట్ అయ్యారు."
+    },
+    {
+      "id": "notif-1794380474870-76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "timestamp": "12:31:14 pm",
+      "createdAt": "2026-11-11T07:01:14.871Z",
+      "sentAt": "2026-11-11T07:01:14.871Z",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "parentName": "Mohan Rao (Raj Parent)",
+      "parentPhone": "9390472505",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "DELIVERED",
+      "message": "⚠️ *ATTENDANCE NOTIFICATION* ⚠️\n\n*This person was absent today at this time*\n\n👤 *Student:* Raj (25H75A0406)\n🏫 *Class:* ECE - A\n📅 *Date:* 2026-11-11\n⏰ *Time:* 12:31 PM\n📌 *Status:* ABSENT (MARKED_ABSENT)\n\n_College Smart Attendance Automation_",
+      "actionType": "MARKED_ABSENT",
+      "voicePrompt": "Attendance Alert: This person, Raj, was absent today at this time, 12:31 PM.",
+      "voiceTelugu": "నమస్కారం అండి. కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి హెచ్చరిక. మీ అబ్బాయి Raj (25H75A0406) ఈరోజు (2026-11-11) సమయం 12:31 PM కి ఆబ్సెంట్ అయ్యారు."
+    },
+    {
+      "id": "notif-1794380362957-76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "timestamp": "12:29:22 pm",
+      "createdAt": "2026-11-11T06:59:22.957Z",
+      "sentAt": "2026-11-11T06:59:22.957Z",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "parentName": "Mohan Rao (Raj Parent)",
+      "parentPhone": "9390472505",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "SENT",
+      "message": "Your son Raj is absent today, 2026-11-11."
+    },
+    {
+      "id": "notif-1794380010239-9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "timestamp": "12:23:30 pm",
+      "createdAt": "2026-11-11T06:53:30.239Z",
+      "sentAt": "2026-11-11T06:53:30.239Z",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "parentName": "SAILAJA (Mother)",
+      "parentPhone": "9390472505",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "SENT",
+      "message": "Your son Vamsi Krishna Bellamkonda is absent today, 2026-11-11."
+    },
+    {
+      "id": "notif-1794380009340-9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "timestamp": "12:23:29 pm",
+      "createdAt": "2026-11-11T06:53:29.341Z",
+      "sentAt": "2026-11-11T06:53:29.341Z",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "parentName": "SAILAJA (Mother)",
+      "parentPhone": "9390472505",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "SENT",
+      "message": "Your son Vamsi Krishna Bellamkonda is absent today, 2026-11-11."
+    },
+    {
+      "id": "notif-1794380008299-9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "timestamp": "12:23:28 pm",
+      "createdAt": "2026-11-11T06:53:28.354Z",
+      "sentAt": "2026-11-11T06:53:28.354Z",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "parentName": "SAILAJA (Mother)",
+      "parentPhone": "9390472505",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "SENT",
+      "message": "Your son Vamsi Krishna Bellamkonda is absent today, 2026-11-11."
+    },
+    {
+      "id": "notif-1794378023268-9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "timestamp": "11:50:23 am",
+      "createdAt": "2026-11-11T06:20:23.269Z",
+      "sentAt": "2026-11-11T06:20:23.269Z",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "parentName": "SAILAJA (Mother)",
+      "parentPhone": "9390472505",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "SENT",
+      "message": "Your son Vamsi Krishna Bellamkonda is absent today, 2026-11-11."
+    },
+    {
+      "id": "notif-1794377988685-9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+      "timestamp": "11:49:48 am",
+      "createdAt": "2026-11-11T06:19:48.690Z",
+      "sentAt": "2026-11-11T06:19:48.690Z",
+      "studentName": "Vamsi Krishna Bellamkonda",
+      "rollNumber": "25H75A0401",
+      "className": "ECE - A",
+      "parentName": "SAILAJA (Mother)",
+      "parentPhone": "9390472505",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "SENT",
+      "message": "Your son Vamsi Krishna Bellamkonda is absent today, 2026-11-11."
+    },
+    {
+      "id": "notif-1794377757459-76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "timestamp": "11:45:57 am",
+      "createdAt": "2026-11-11T06:15:57.460Z",
+      "sentAt": "2026-11-11T06:15:57.460Z",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "parentName": "Mohan Rao (Raj Parent)",
+      "parentPhone": "9390472505",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "SENT",
+      "message": "Your son Raj is absent today, 2026-11-11."
+    },
+    {
+      "id": "notif-1794377747560-76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "timestamp": "11:45:47 am",
+      "createdAt": "2026-11-11T06:15:47.631Z",
+      "sentAt": "2026-11-11T06:15:47.631Z",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "parentName": "Mohan Rao (Raj Parent)",
+      "parentPhone": "9390472505",
+      "senderPhone": "9390472505",
+      "channel": "WHATSAPP",
+      "status": "SENT",
+      "message": "Your son Raj is absent today, 2026-11-11."
+    },
+    {
+      "id": "notif-1794339047494-76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+      "timestamp": "01:00:47 am",
+      "createdAt": "2026-11-10T19:30:47.524Z",
+      "sentAt": "2026-11-10T19:30:47.525Z",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "parentName": "Mohan Rao (Raj Parent)",
+      "parentPhone": "8976463347",
+      "senderPhone": "8976463347",
+      "channel": "WHATSAPP",
+      "status": "SENT",
+      "message": "MIC College of Technology Alert (From +91 8976463347): Your ward Raj (25H75A0406) was marked ABSENT today (2026-11-11) in ECE - A. Automated Telugu AI Voice Call initiated from +91 8976463347 to +91 8976463347."
+    },
+    {
+      "id": "alt-01",
+      "timestamp": "09:15:01 AM",
+      "studentName": "Raj",
+      "rollNumber": "25H75A0406",
+      "className": "ECE - A",
+      "parentName": "Mohan Rao (Raj Parent)",
+      "parentPhone": "8976463347",
+      "senderPhone": "8976463347",
+      "channel": "WHATSAPP",
+      "status": "delivered",
+      "message": "MIC College of Technology Alert (From +91 8976463347): Your ward Raj (25H75A0406) was marked ABSENT today in ECE - A. Automated Telugu AI Voice Call initiated to +91 8976463347."
+    }
+  ]
+}

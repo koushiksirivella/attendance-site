@@ -1,0 +1,156 @@
+{
+  "name": "Student Absent Notification & Call Automation",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "absent-alert",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [0, 96],
+      "id": "347e47d1-5a9f-4d04-b0fc-f0f3f8ac01cb",
+      "name": "Absent Alert Webhook",
+      "webhookId": "d053c192-2dfa-4f63-a611-e88b7aa4b3b1"
+    },
+    {
+      "parameters": {
+        "language": "javaScript",
+        "jsCode": "const raw = $input.first().json;\nconst item = raw.body || raw;\n\nconst studentName = item.studentName || 'Student';\nconst rollNumber = item.rollNumber || 'N/A';\nconst className = item.className || 'Class';\nconst date = item.date || new Date().toISOString().split('T')[0];\nconst time = item.time || item.periodTiming || new Date().toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });\nconst actionType = item.actionType || 'MARKED_ABSENT';\nconst shouldCall = item.shouldCall === true || item.shouldCall === 'true';\nconst relation = (item.gender === 'female' || (item.relation && item.relation.includes('daughter'))) ? 'daughter' : 'son';\nconst relationTelugu = relation === 'daughter' ? 'అమ్మాయి' : 'అబ్బాయి';\nconst cleanPhone = (item.parentPhone || '9390472505').replace(/\\D/g, '');\nconst chatId = cleanPhone ? (cleanPhone.length === 10 ? `91${cleanPhone}@c.us` : `${cleanPhone}@c.us`) : '919390472505@c.us';\n\n// Required message:\nconst requiredMessage = `This person was absent today at this time`;\nconst detailedAlert = `This person (${studentName}) was absent today (${date}) at this time (${time}).`;\nconst whatsappMessage = `⚠️ ATTENDANCE NOTIFICATION ⚠️\\n\\n${requiredMessage}\\n\\n👤 Student: ${studentName} (${rollNumber})\\n🏫 Class: ${className}\\n📅 Date: ${date}\\n⏰ Time: ${time}\\n📌 Status: ABSENT (${actionType})\\n\\nCollege Smart Attendance Automation`;\n\n// Voice feature:\nconst voiceEnglish = `Attendance Alert: This person, ${studentName}, was absent today at this time, ${time}.`;\nconst voiceTelugu = `నమస్కారం అండి. కాలేజ్ ఆఫ్ టెక్నాలజీ నుండి హెచ్చరిక. మీ ${relationTelugu} ${studentName} (${rollNumber}) ఈరోజు (${date}) సమయం ${time} కి ఆబ్సెంట్ అయ్యారు.`;\n\nreturn [{\n  json: {\n    ...item,\n    studentName,\n    rollNumber,\n    className,\n    date,\n    time,\n    actionType,\n    relation,\n    relationTelugu,\n    requiredMessage,\n    detailedAlert,\n    whatsappMessage,\n    cleanPhone,\n    chatId,\n    shouldCall,\n    voiceEnglish,\n    voiceTelugu,\n    voicePrompt: voiceEnglish,\n    voiceFeatures: {\n      enabled: true,\n      englishVoiceText: voiceEnglish,\n      teluguVoiceText: voiceTelugu,\n      audioSpeed: 0.95,\n      pitch: 1.0,\n      mode: 'multilingual_telephony_tts'\n    },\n    status: 'PROCESSED',\n    processedAt: new Date().toISOString()\n  }\n}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [224, 96],
+      "id": "05961ec9-aff5-4d57-b21f-eb275f56488c",
+      "name": "AI Brain & Message Formatter"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose"
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.shouldCall }}",
+              "operator": {
+                "type": "boolean",
+                "operation": "true"
+              }
+            }
+          ],
+          "combinator": "and"
+        }
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [448, 96],
+      "id": "20b07b30-4485-4d36-ae6d-6d628659f249",
+      "name": "Should Call Parent?"
+    },
+    {
+      "parameters": {
+        "language": "javaScript",
+        "jsCode": "const item = $input.first().json;\nreturn [{\n  json: {\n    ...item,\n    callStatus: 'DIALED',\n    callAction: 'VOICE_CALL_SCHEDULED',\n    voicePrompt: item.teluguSpeech\n  }\n}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [672, 0],
+      "id": "5a896a4c-7835-481a-9783-0cc88c95bcfa",
+      "name": "Prepare AI Voice Call Turn"
+    },
+    {
+      "parameters": {
+        "language": "javaScript",
+        "jsCode": "const item = $input.first().json;\nreturn [{\n  json: {\n    ...item,\n    callStatus: 'SKIPPED',\n    callAction: 'MESSAGE_ONLY'\n  }\n}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [672, 192],
+      "id": "b67f9692-babb-4623-b8d7-32a0c2abb090",
+      "name": "Skip Voice Call"
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({\n  success: true,\n  status: \"ABSENT_PROCESSED\",\n  action: $json.actionType,\n  requiredMessage: $json.requiredMessage,\n  detailedAlert: $json.detailedAlert,\n  whatsappMessage: $json.whatsappMessage,\n  studentName: $json.studentName,\n  rollNumber: $json.rollNumber,\n  className: $json.className,\n  date: $json.date,\n  time: $json.time,\n  parentPhone: $json.cleanPhone,\n  chatId: $json.chatId,\n  shouldCall: $json.shouldCall,\n  callStatus: $json.callStatus,\n  voiceFeature: $json.voiceFeatures,\n  voicePrompt: $json.voiceEnglish,\n  voiceTelugu: $json.voiceTelugu,\n  processedAt: $json.processedAt\n}) }}"
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [896, 96],
+      "id": "1402b515-f957-4fdc-9769-95e4c16073a8",
+      "name": "Return Status to App"
+    }
+  ],
+  "connections": {
+    "Absent Alert Webhook": {
+      "main": [
+        [
+          {
+            "node": "AI Brain & Message Formatter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Brain & Message Formatter": {
+      "main": [
+        [
+          {
+            "node": "Should Call Parent?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Should Call Parent?": {
+      "main": [
+        [
+          {
+            "node": "Prepare AI Voice Call Turn",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Skip Voice Call",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare AI Voice Call Turn": {
+      "main": [
+        [
+          {
+            "node": "Return Status to App",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Skip Voice Call": {
+      "main": [
+        [
+          {
+            "node": "Return Status to App",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

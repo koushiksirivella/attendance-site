@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-800 antialiased font-sans selection:bg-indigo-500 selection:text-white;
+  }
+}
+
+/* Custom phone ringing animations */
+@keyframes ring-pulse {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
+  }
+  70% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 25px rgba(239, 68, 68, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
+  }
+}
+
+.animate-ring-pulse {
+  animation: ring-pulse 1.8s infinite;
+}
+
+@keyframes call-waveform {
+  0%, 100% { height: 6px; }
+  50% { height: 28px; }
+}
+
+.call-bar {
+  animation: call-waveform 1.2s ease-in-out infinite;
+}
+.call-bar:nth-child(2) { animation-delay: 0.15s; }
+.call-bar:nth-child(3) { animation-delay: 0.3s; }
+.call-bar:nth-child(4) { animation-delay: 0.45s; }
+.call-bar:nth-child(5) { animation-delay: 0.6s; }
+.call-bar:nth-child(6) { animation-delay: 0.25s; }
+.call-bar:nth-child(7) { animation-delay: 0.5s; }
+
+/* Custom smooth scroll */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

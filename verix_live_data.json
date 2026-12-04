@@ -1,0 +1,328 @@
+{
+  "/api/dashboard/c833b3c2-aed0-4b5b-be65-16fd42b4e843": {
+    "success": true,
+    "dashboard": {
+      "date": "2026-11-11",
+      "students": {
+        "total": 7,
+        "active": 7,
+        "inactive": 0
+      },
+      "teachers": {
+        "total": 2,
+        "active": 2,
+        "inactive": 0
+      },
+      "classes": {
+        "total": 1,
+        "active": 1,
+        "inactive": 0
+      },
+      "parents": {
+        "total": 4,
+        "active": 4,
+        "inactive": 0
+      },
+      "todayAttendance": {
+        "total": 7,
+        "present": 0,
+        "absent": 0,
+        "unmarked": 7,
+        "marked": 0,
+        "attendancePercentage": 0
+      },
+      "classAttendance": [
+        {
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "className": "ECE",
+          "section": "A",
+          "totalStudents": 7,
+          "present": 0,
+          "absent": 0,
+          "unmarked": 7,
+          "marked": 0,
+          "attendancePercentage": 0,
+          "active": true
+        }
+      ],
+      "recentAttendance": [
+        {
+          "id": "att-bhanu-recent",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "studentId": "bhanu-prasad-79cbf3d6",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "date": "2026-11-10T00:00:00.000Z",
+          "status": "ABSENT",
+          "markedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c",
+          "markedAt": "2026-11-10T17:43:06.000Z",
+          "updatedAt": "2026-11-10T17:43:06.000Z",
+          "updatedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c",
+          "student": {
+            "id": "bhanu-prasad-79cbf3d6",
+            "name": "Bhanu Prasad",
+            "rollNo": "24ECE106"
+          },
+          "class": {
+            "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+            "name": "ECE",
+            "section": "A"
+          }
+        },
+        {
+          "id": "e22c8191-e7c7-4c19-98a2-85028aae0de1",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "studentId": "76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "date": "2026-11-10T00:00:00.000Z",
+          "status": "ABSENT",
+          "markedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c",
+          "markedAt": "2026-11-10T17:43:05.814Z",
+          "updatedAt": "2026-11-10T17:43:05.814Z",
+          "updatedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c",
+          "student": {
+            "id": "76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+            "name": "Raj",
+            "rollNo": "25H75A0406"
+          },
+          "class": {
+            "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+            "name": "ECE",
+            "section": "A"
+          }
+        },
+        {
+          "id": "4b5773ad-422e-4836-a93e-1b28a0bca05a",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "date": "2026-11-10T00:00:00.000Z",
+          "status": "ABSENT",
+          "markedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c",
+          "markedAt": "2026-11-10T17:43:04.370Z",
+          "updatedAt": "2026-11-10T17:43:04.370Z",
+          "updatedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c",
+          "student": {
+            "id": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+            "name": "Vamsi Krishna Bellamkonda",
+            "rollNo": "25H75A0401"
+          },
+          "class": {
+            "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+            "name": "ECE",
+            "section": "A"
+          }
+        },
+        {
+          "id": "3ca158aa-8b97-459c-a898-357118642b7e",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "studentId": "76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "date": "2026-10-14T00:00:00.000Z",
+          "status": "PRESENT",
+          "markedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c",
+          "markedAt": "2026-10-14T08:37:41.668Z",
+          "updatedAt": "2026-10-14T08:37:41.668Z",
+          "updatedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c",
+          "student": {
+            "id": "76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+            "name": "Raj",
+            "rollNo": "25H75A0406"
+          },
+          "class": {
+            "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+            "name": "ECE",
+            "section": "A"
+          }
+        },
+        {
+          "id": "eb7c6e7d-a86a-4f82-9bf7-aacb591b9027",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "date": "2026-10-14T00:00:00.000Z",
+          "status": "ABSENT",
+          "markedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c",
+          "markedAt": "2026-10-14T08:37:39.716Z",
+          "updatedAt": "2026-10-14T08:37:39.716Z",
+          "updatedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c",
+          "student": {
+            "id": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+            "name": "Vamsi Krishna Bellamkonda",
+            "rollNo": "25H75A0401"
+          },
+          "class": {
+            "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+            "name": "ECE",
+            "section": "A"
+          }
+        },
+        {
+          "id": "52eed17c-4889-4334-ab8b-5e4bfa028dd2",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "studentId": "76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "date": "2026-10-11T00:00:00.000Z",
+          "status": "UNMARKED",
+          "markedByUserId": null,
+          "markedAt": null,
+          "updatedAt": "2026-10-11T04:54:35.457Z",
+          "updatedByUserId": null,
+          "student": {
+            "id": "76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+            "name": "Raj",
+            "rollNo": "25H75A0406"
+          },
+          "class": {
+            "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+            "name": "ECE",
+            "section": "A"
+          }
+        },
+        {
+          "id": "f44c57cf-b927-4137-9644-88ee85544d67",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "date": "2026-10-11T00:00:00.000Z",
+          "status": "UNMARKED",
+          "markedByUserId": null,
+          "markedAt": null,
+          "updatedAt": "2026-10-11T04:54:34.770Z",
+          "updatedByUserId": null,
+          "student": {
+            "id": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+            "name": "Vamsi Krishna Bellamkonda",
+            "rollNo": "25H75A0401"
+          },
+          "class": {
+            "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+            "name": "ECE",
+            "section": "A"
+          }
+        },
+        {
+          "id": "ce1a2ca1-0f33-4733-b65c-a63c32e3cbfc",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "studentId": "76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "date": "2026-10-05T00:00:00.000Z",
+          "status": "UNMARKED",
+          "markedByUserId": null,
+          "markedAt": null,
+          "updatedAt": "2026-10-05T13:02:32.384Z",
+          "updatedByUserId": null,
+          "student": {
+            "id": "76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+            "name": "Raj",
+            "rollNo": "25H75A0406"
+          },
+          "class": {
+            "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+            "name": "ECE",
+            "section": "A"
+          }
+        },
+        {
+          "id": "2ea7e65c-9092-484e-9444-5dcedcc78dcd",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "date": "2026-10-05T00:00:00.000Z",
+          "status": "UNMARKED",
+          "markedByUserId": null,
+          "markedAt": null,
+          "updatedAt": "2026-10-05T12:59:34.643Z",
+          "updatedByUserId": null,
+          "student": {
+            "id": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+            "name": "Vamsi Krishna Bellamkonda",
+            "rollNo": "25H75A0401"
+          },
+          "class": {
+            "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+            "name": "ECE",
+            "section": "A"
+          }
+        },
+        {
+          "id": "a00d72a5-f770-4fbc-a83a-ac4494c97635",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "date": "2026-10-04T00:00:00.000Z",
+          "status": "ABSENT",
+          "markedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c",
+          "markedAt": "2026-10-04T17:43:50.807Z",
+          "updatedAt": "2026-10-04T17:43:50.807Z",
+          "updatedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c",
+          "student": {
+            "id": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+            "name": "Vamsi Krishna Bellamkonda",
+            "rollNo": "25H75A0401"
+          },
+          "class": {
+            "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+            "name": "ECE",
+            "section": "A"
+          }
+        },
+        {
+          "id": "285e5add-fdd9-4f49-9439-0f4cd1b2022a",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "date": "2026-10-03T18:30:00.000Z",
+          "status": "ABSENT",
+          "markedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c",
+          "markedAt": "2026-10-04T07:41:51.040Z",
+          "updatedAt": "2026-10-04T07:41:51.040Z",
+          "updatedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c",
+          "student": {
+            "id": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+            "name": "Vamsi Krishna Bellamkonda",
+            "rollNo": "25H75A0401"
+          },
+          "class": {
+            "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+            "name": "ECE",
+            "section": "A"
+          }
+        }
+      ]
+    }
+  },
+  "/api/classes": {
+    "success": false,
+    "message": "schoolId is required"
+  },
+  "/api/students": {
+    "success": false,
+    "message": "schoolId is required"
+  },
+  "/api/users": {
+    "success": false,
+    "message": "schoolId is required"
+  },
+  "/api/parents": {
+    "success": false,
+    "message": "schoolId or studentId is required"
+  },
+  "/api/notifications": {
+    "success": false,
+    "message": "schoolId is required"
+  },
+  "/api/schools/c833b3c2-aed0-4b5b-be65-16fd42b4e843": {
+    "success": true,
+    "school": {
+      "id": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+      "name": "verix",
+      "address": "Kanchikacherla, Andhrapradesh,521185",
+      "phone": "9885385003",
+      "email": "krishnavamsi1021@gmail.com",
+      "timezone": "Asia/Kolkata",
+      "attendanceCutoffTime": "18:00",
+      "createdAt": "2026-10-03T18:15:46.705Z",
+      "updatedAt": "2026-10-24T06:58:47.400Z"
+    }
+  }
+}

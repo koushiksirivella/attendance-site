@@ -1,0 +1,602 @@
+{
+  "/api/classes?schoolId=c833b3c2-aed0-4b5b-be65-16fd42b4e843": {
+    "success": true,
+    "classes": [
+      {
+        "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+        "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+        "name": "ECE",
+        "section": "A",
+        "classTeacherId": "bc0d4015-8c20-412e-a234-299380239c6d",
+        "active": true,
+        "createdAt": "2026-10-03T19:26:00.199Z",
+        "updatedAt": "2026-10-04T06:17:48.395Z",
+        "classTeacher": {
+          "id": "bc0d4015-8c20-412e-a234-299380239c6d",
+          "name": "Test Teacher",
+          "email": "testteacher@example.com"
+        },
+        "_count": {
+          "students": 2
+        }
+      }
+    ]
+  },
+  "/api/students?schoolId=c833b3c2-aed0-4b5b-be65-16fd42b4e843": {
+    "success": true,
+    "students": [
+      {
+        "id": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+        "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+        "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+        "name": "Vamsi Krishna Bellamkonda",
+        "rollNo": "25H75A0401",
+        "dob": "2006-10-21T00:00:00.000Z",
+        "gender": "Male",
+        "active": true,
+        "joinedDate": "2026-10-03T19:30:24.303Z",
+        "leftDate": null,
+        "createdAt": "2026-10-03T19:30:24.303Z",
+        "updatedAt": "2026-10-03T19:30:24.303Z",
+        "class": {
+          "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "name": "ECE",
+          "section": "A",
+          "classTeacherId": "bc0d4015-8c20-412e-a234-299380239c6d",
+          "active": true,
+          "createdAt": "2026-10-03T19:26:00.199Z",
+          "updatedAt": "2026-10-04T06:17:48.395Z"
+        },
+        "parents": [
+          {
+            "id": "parent-sailaja",
+            "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+            "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+            "name": "SAILAJA",
+            "relation": "Mother",
+            "phonePrimary": "9885385003",
+            "whatsappEnabled": true,
+            "active": true
+          }
+        ]
+      },
+      {
+        "id": "76b6a8f1-11e5-4d12-ab5a-55da994cc265",
+        "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+        "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+        "name": "Raj",
+        "rollNo": "25H75A0406",
+        "dob": "2026-10-05T00:00:00.000Z",
+        "gender": "Male",
+        "active": true,
+        "joinedDate": "2026-10-05T13:02:19.600Z",
+        "leftDate": null,
+        "createdAt": "2026-10-05T13:02:19.600Z",
+        "updatedAt": "2026-10-05T13:02:19.600Z",
+        "class": {
+          "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "name": "ECE",
+          "section": "A",
+          "classTeacherId": "bc0d4015-8c20-412e-a234-299380239c6d",
+          "active": true,
+          "createdAt": "2026-10-03T19:26:00.199Z",
+          "updatedAt": "2026-10-04T06:17:48.395Z"
+        },
+        "parents": []
+      },
+      {
+        "id": "bhanu-prasad-79cbf3d6",
+        "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+        "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+        "name": "Bhanu Prasad",
+        "rollNo": "24ECE106",
+        "dob": "2006-08-15T00:00:00.000Z",
+        "gender": "Male",
+        "active": true,
+        "joinedDate": "2026-10-03T19:30:24.303Z",
+        "leftDate": null,
+        "createdAt": "2026-10-03T19:30:24.303Z",
+        "updatedAt": "2026-10-03T19:30:24.303Z",
+        "class": {
+          "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "name": "ECE",
+          "section": "A"
+        },
+        "parents": [
+          {
+            "id": "parent-subbarao",
+            "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+            "studentId": "bhanu-prasad-79cbf3d6",
+            "name": "Subbarao",
+            "relation": "Father",
+            "phonePrimary": "9014250925",
+            "whatsappEnabled": true,
+            "active": true
+          }
+        ]
+      },
+      {
+        "id": "kiran-79cbf3d6",
+        "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+        "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+        "name": "Kiran",
+        "rollNo": "24ECE107",
+        "dob": "2006-05-10T00:00:00.000Z",
+        "gender": "Male",
+        "active": true,
+        "joinedDate": "2026-10-03T19:30:24.303Z",
+        "leftDate": null,
+        "createdAt": "2026-10-03T19:30:24.303Z",
+        "updatedAt": "2026-10-03T19:30:24.303Z",
+        "class": {
+          "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "name": "ECE",
+          "section": "A"
+        },
+        "parents": [
+          {
+            "id": "parent-kiran",
+            "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+            "studentId": "kiran-79cbf3d6",
+            "name": "Kiran Kumar",
+            "relation": "Father",
+            "phonePrimary": "9390472505",
+            "whatsappEnabled": true,
+            "active": true
+          }
+        ]
+      }
+    ]
+  },
+  "/api/users?schoolId=c833b3c2-aed0-4b5b-be65-16fd42b4e843": {
+    "success": true,
+    "users": [
+      {
+        "id": "bc0d4015-8c20-412e-a234-299380239c6d",
+        "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+        "name": "Test Teacher",
+        "email": "testteacher@example.com",
+        "phone": null,
+        "role": "TEACHER",
+        "active": true,
+        "createdAt": "2026-10-04T05:59:53.549Z",
+        "lastLoginAt": "2026-10-04T06:47:25.899Z",
+        "assignedClasses": [
+          {
+            "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+            "name": "ECE",
+            "section": "A",
+            "active": true,
+            "_count": {
+              "students": 2
+            }
+          }
+        ]
+      },
+      {
+        "id": "3420f293-a694-49dd-a9a4-02f5ef39926e",
+        "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+        "name": "SriinivasaRao",
+        "email": "srinivasa.teacher@gmail.com",
+        "phone": "9908880245",
+        "role": "TEACHER",
+        "active": true,
+        "createdAt": "2026-10-03T19:28:36.339Z",
+        "lastLoginAt": "2026-11-10T17:52:17.433Z",
+        "assignedClasses": []
+      }
+    ],
+    "teachers": [
+      {
+        "id": "bc0d4015-8c20-412e-a234-299380239c6d",
+        "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+        "name": "Test Teacher",
+        "email": "testteacher@example.com",
+        "phone": null,
+        "role": "TEACHER",
+        "active": true,
+        "createdAt": "2026-10-04T05:59:53.549Z",
+        "lastLoginAt": "2026-10-04T06:47:25.899Z",
+        "assignedClasses": [
+          {
+            "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+            "name": "ECE",
+            "section": "A",
+            "active": true,
+            "_count": {
+              "students": 2
+            }
+          }
+        ]
+      },
+      {
+        "id": "3420f293-a694-49dd-a9a4-02f5ef39926e",
+        "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+        "name": "SriinivasaRao",
+        "email": "srinivasa.teacher@gmail.com",
+        "phone": "9908880245",
+        "role": "TEACHER",
+        "active": true,
+        "createdAt": "2026-10-03T19:28:36.339Z",
+        "lastLoginAt": "2026-11-10T17:52:17.433Z",
+        "assignedClasses": []
+      }
+    ]
+  },
+  "/api/parents?schoolId=c833b3c2-aed0-4b5b-be65-16fd42b4e843": {
+    "success": true,
+    "parents": [
+      {
+        "id": "5f6cd9ab-213d-43c5-9c48-d748abf3904b",
+        "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+        "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+        "name": "SAILAJA",
+        "relation": "Mother",
+        "phonePrimary": "9885385003",
+        "phoneSecondary": "9390472505",
+        "preferredLanguage": "Telugu",
+        "whatsappEnabled": true,
+        "active": true,
+        "createdAt": "2026-10-03T19:35:34.506Z",
+        "updatedAt": "2026-10-04T07:45:28.863Z",
+        "student": {
+          "id": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "name": "Vamsi Krishna Bellamkonda",
+          "rollNo": "25H75A0401",
+          "dob": "2006-10-21T00:00:00.000Z",
+          "gender": "Male",
+          "active": true,
+          "joinedDate": "2026-10-03T19:30:24.303Z",
+          "leftDate": null,
+          "createdAt": "2026-10-03T19:30:24.303Z",
+          "updatedAt": "2026-10-03T19:30:24.303Z",
+          "class": {
+            "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+            "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+            "name": "ECE",
+            "section": "A",
+            "classTeacherId": "bc0d4015-8c20-412e-a234-299380239c6d",
+            "active": true,
+            "createdAt": "2026-10-03T19:26:00.199Z",
+            "updatedAt": "2026-10-04T06:17:48.395Z"
+          }
+        }
+      },
+      {
+        "id": "parent-subbarao",
+        "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+        "studentId": "bhanu-prasad-79cbf3d6",
+        "name": "Subbarao",
+        "relation": "Father",
+        "phonePrimary": "9014250925",
+        "phoneSecondary": "9390472505",
+        "preferredLanguage": "Telugu",
+        "whatsappEnabled": true,
+        "active": true,
+        "createdAt": "2026-10-03T19:35:34.506Z",
+        "updatedAt": "2026-10-04T07:45:28.863Z",
+        "student": {
+          "id": "bhanu-prasad-79cbf3d6",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "name": "Bhanu Prasad",
+          "rollNo": "24ECE106",
+          "dob": "2006-08-15T00:00:00.000Z",
+          "gender": "Male",
+          "active": true,
+          "joinedDate": "2026-10-03T19:30:24.303Z",
+          "leftDate": null,
+          "createdAt": "2026-10-03T19:30:24.303Z",
+          "updatedAt": "2026-10-03T19:30:24.303Z",
+          "class": {
+            "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+            "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+            "name": "ECE",
+            "section": "A",
+            "classTeacherId": "bc0d4015-8c20-412e-a234-299380239c6d",
+            "active": true,
+            "createdAt": "2026-10-03T19:26:00.199Z",
+            "updatedAt": "2026-10-04T06:17:48.395Z"
+          }
+        }
+      },
+      {
+        "id": "parent-kiran",
+        "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+        "studentId": "kiran-79cbf3d6",
+        "name": "Kiran Kumar",
+        "relation": "Father",
+        "phonePrimary": "9390472505",
+        "phoneSecondary": null,
+        "preferredLanguage": "Telugu",
+        "whatsappEnabled": true,
+        "active": true,
+        "createdAt": "2026-10-03T19:35:34.506Z",
+        "updatedAt": "2026-10-04T07:45:28.863Z",
+        "student": {
+          "id": "kiran-79cbf3d6",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "name": "Kiran",
+          "rollNo": "24ECE107",
+          "dob": "2006-05-10T00:00:00.000Z",
+          "gender": "Male",
+          "active": true,
+          "joinedDate": "2026-10-03T19:30:24.303Z",
+          "leftDate": null,
+          "createdAt": "2026-10-03T19:30:24.303Z",
+          "updatedAt": "2026-10-03T19:30:24.303Z",
+          "class": {
+            "id": "79cbf3d6-badd-48f1-9378-1004324286db",
+            "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+            "name": "ECE",
+            "section": "A",
+            "classTeacherId": "bc0d4015-8c20-412e-a234-299380239c6d",
+            "active": true,
+            "createdAt": "2026-10-03T19:26:00.199Z",
+            "updatedAt": "2026-10-04T06:17:48.395Z"
+          }
+        }
+      }
+    ]
+  },
+  "/api/notifications?schoolId=c833b3c2-aed0-4b5b-be65-16fd42b4e843": {
+    "success": true,
+    "notifications": [
+      {
+        "id": "acec6249-1798-4513-b496-aafb7eff8bdc",
+        "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+        "attendanceId": "4b5773ad-422e-4836-a93e-1b28a0bca05a",
+        "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+        "parentId": "5f6cd9ab-213d-43c5-9c48-d748abf3904b",
+        "channel": "WHATSAPP",
+        "provider": "PENDING",
+        "recipientPhone": "9885385003",
+        "templateId": null,
+        "status": "QUEUED",
+        "providerMessageId": null,
+        "attemptCount": 0,
+        "queuedAt": "2026-11-10T17:21:38.519Z",
+        "sentAt": null,
+        "deliveredAt": null,
+        "failedAt": null,
+        "errorMessage": null,
+        "lastAttemptAt": null,
+        "createdAt": "2026-11-10T17:21:38.522Z",
+        "updatedAt": "2026-11-10T17:21:38.522Z",
+        "student": {
+          "id": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "name": "Vamsi Krishna Bellamkonda",
+          "rollNo": "25H75A0401",
+          "dob": "2006-10-21T00:00:00.000Z",
+          "gender": "Male",
+          "active": true,
+          "joinedDate": "2026-10-03T19:30:24.303Z",
+          "leftDate": null,
+          "createdAt": "2026-10-03T19:30:24.303Z",
+          "updatedAt": "2026-10-03T19:30:24.303Z"
+        },
+        "parent": {
+          "id": "5f6cd9ab-213d-43c5-9c48-d748abf3904b",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+          "name": "SAILAJA",
+          "relation": "Mother",
+          "phonePrimary": "9885385003",
+          "phoneSecondary": null,
+          "preferredLanguage": "English",
+          "whatsappEnabled": true,
+          "active": true,
+          "createdAt": "2026-10-03T19:35:34.506Z",
+          "updatedAt": "2026-10-04T07:45:28.863Z"
+        },
+        "attendance": {
+          "id": "4b5773ad-422e-4836-a93e-1b28a0bca05a",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "date": "2026-11-10T00:00:00.000Z",
+          "status": "ABSENT",
+          "markedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c",
+          "markedAt": "2026-11-10T17:43:04.370Z",
+          "updatedAt": "2026-11-10T17:43:04.370Z",
+          "updatedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c"
+        }
+      },
+      {
+        "id": "92184591-093e-49a2-9d04-5e9d81fb9582",
+        "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+        "attendanceId": "eb7c6e7d-a86a-4f82-9bf7-aacb591b9027",
+        "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+        "parentId": "5f6cd9ab-213d-43c5-9c48-d748abf3904b",
+        "channel": "WHATSAPP",
+        "provider": "PENDING",
+        "recipientPhone": "9885385003",
+        "templateId": null,
+        "status": "FAILED",
+        "providerMessageId": null,
+        "attemptCount": 0,
+        "queuedAt": "2026-10-14T08:37:40.825Z",
+        "sentAt": null,
+        "deliveredAt": null,
+        "failedAt": "2026-10-14T08:37:43.026Z",
+        "errorMessage": "authentication failed, auth token is not valid for account AC_REDACTED",
+        "lastAttemptAt": "2026-10-14T08:37:43.026Z",
+        "createdAt": "2026-10-14T08:37:40.827Z",
+        "updatedAt": "2026-10-14T08:37:43.029Z",
+        "student": {
+          "id": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "name": "Vamsi Krishna Bellamkonda",
+          "rollNo": "25H75A0401",
+          "dob": "2006-10-21T00:00:00.000Z",
+          "gender": "Male",
+          "active": true,
+          "joinedDate": "2026-10-03T19:30:24.303Z",
+          "leftDate": null,
+          "createdAt": "2026-10-03T19:30:24.303Z",
+          "updatedAt": "2026-10-03T19:30:24.303Z"
+        },
+        "parent": {
+          "id": "5f6cd9ab-213d-43c5-9c48-d748abf3904b",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+          "name": "SAILAJA",
+          "relation": "Mother",
+          "phonePrimary": "9885385003",
+          "phoneSecondary": null,
+          "preferredLanguage": "English",
+          "whatsappEnabled": true,
+          "active": true,
+          "createdAt": "2026-10-03T19:35:34.506Z",
+          "updatedAt": "2026-10-04T07:45:28.863Z"
+        },
+        "attendance": {
+          "id": "eb7c6e7d-a86a-4f82-9bf7-aacb591b9027",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "date": "2026-10-14T00:00:00.000Z",
+          "status": "ABSENT",
+          "markedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c",
+          "markedAt": "2026-10-14T08:37:39.716Z",
+          "updatedAt": "2026-10-14T08:37:39.716Z",
+          "updatedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c"
+        }
+      },
+      {
+        "id": "0de024ba-38a3-4929-b208-a9fc092ed6df",
+        "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+        "attendanceId": "a00d72a5-f770-4fbc-a83a-ac4494c97635",
+        "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+        "parentId": "5f6cd9ab-213d-43c5-9c48-d748abf3904b",
+        "channel": "WHATSAPP",
+        "provider": "TWILIO_WHATSAPP",
+        "recipientPhone": "9885385003",
+        "templateId": null,
+        "status": "SENT",
+        "providerMessageId": "MM5fbc6ae01b3fbfeee035f847a737faa2",
+        "attemptCount": 1,
+        "queuedAt": "2026-10-04T17:43:51.957Z",
+        "sentAt": "2026-10-04T17:43:55.857Z",
+        "deliveredAt": null,
+        "failedAt": null,
+        "errorMessage": null,
+        "lastAttemptAt": "2026-10-04T17:43:55.857Z",
+        "createdAt": "2026-10-04T17:43:51.959Z",
+        "updatedAt": "2026-10-04T17:43:55.865Z",
+        "student": {
+          "id": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "name": "Vamsi Krishna Bellamkonda",
+          "rollNo": "25H75A0401",
+          "dob": "2006-10-21T00:00:00.000Z",
+          "gender": "Male",
+          "active": true,
+          "joinedDate": "2026-10-03T19:30:24.303Z",
+          "leftDate": null,
+          "createdAt": "2026-10-03T19:30:24.303Z",
+          "updatedAt": "2026-10-03T19:30:24.303Z"
+        },
+        "parent": {
+          "id": "5f6cd9ab-213d-43c5-9c48-d748abf3904b",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+          "name": "SAILAJA",
+          "relation": "Mother",
+          "phonePrimary": "9885385003",
+          "phoneSecondary": null,
+          "preferredLanguage": "English",
+          "whatsappEnabled": true,
+          "active": true,
+          "createdAt": "2026-10-03T19:35:34.506Z",
+          "updatedAt": "2026-10-04T07:45:28.863Z"
+        },
+        "attendance": {
+          "id": "a00d72a5-f770-4fbc-a83a-ac4494c97635",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "date": "2026-10-04T00:00:00.000Z",
+          "status": "ABSENT",
+          "markedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c",
+          "markedAt": "2026-10-04T17:43:50.807Z",
+          "updatedAt": "2026-10-04T17:43:50.807Z",
+          "updatedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c"
+        }
+      },
+      {
+        "id": "660be1a5-1615-4d4a-b188-9009c0e4acde",
+        "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+        "attendanceId": "285e5add-fdd9-4f49-9439-0f4cd1b2022a",
+        "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+        "parentId": "5f6cd9ab-213d-43c5-9c48-d748abf3904b",
+        "channel": "WHATSAPP",
+        "provider": "TWILIO_WHATSAPP",
+        "recipientPhone": "9885385003",
+        "templateId": null,
+        "status": "SENT",
+        "providerMessageId": "MM417bb86e2ed9d5fe54491b87730cfc9d",
+        "attemptCount": 1,
+        "queuedAt": "2026-10-04T07:59:34.042Z",
+        "sentAt": "2026-10-04T08:00:32.211Z",
+        "deliveredAt": null,
+        "failedAt": null,
+        "errorMessage": null,
+        "lastAttemptAt": "2026-10-04T08:00:32.211Z",
+        "createdAt": "2026-10-04T07:28:45.632Z",
+        "updatedAt": "2026-10-04T08:00:32.218Z",
+        "student": {
+          "id": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "name": "Vamsi Krishna Bellamkonda",
+          "rollNo": "25H75A0401",
+          "dob": "2006-10-21T00:00:00.000Z",
+          "gender": "Male",
+          "active": true,
+          "joinedDate": "2026-10-03T19:30:24.303Z",
+          "leftDate": null,
+          "createdAt": "2026-10-03T19:30:24.303Z",
+          "updatedAt": "2026-10-03T19:30:24.303Z"
+        },
+        "parent": {
+          "id": "5f6cd9ab-213d-43c5-9c48-d748abf3904b",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+          "name": "SAILAJA",
+          "relation": "Mother",
+          "phonePrimary": "9885385003",
+          "phoneSecondary": null,
+          "preferredLanguage": "English",
+          "whatsappEnabled": true,
+          "active": true,
+          "createdAt": "2026-10-03T19:35:34.506Z",
+          "updatedAt": "2026-10-04T07:45:28.863Z"
+        },
+        "attendance": {
+          "id": "285e5add-fdd9-4f49-9439-0f4cd1b2022a",
+          "schoolId": "c833b3c2-aed0-4b5b-be65-16fd42b4e843",
+          "studentId": "9e6d3d61-4a48-4b7a-a11c-fbdc807bbcdb",
+          "classId": "79cbf3d6-badd-48f1-9378-1004324286db",
+          "date": "2026-10-03T18:30:00.000Z",
+          "status": "ABSENT",
+          "markedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c",
+          "markedAt": "2026-10-04T07:41:51.040Z",
+          "updatedAt": "2026-10-04T07:41:51.040Z",
+          "updatedByUserId": "3df26ddc-a966-450f-89fa-7cc4b704132c"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WhatsApp Gateway - Scan QR Code</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 20px;
+      padding: 32px;
+      max-width: 460px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    }
+    .logo {
+      width: 56px;
+      height: 56px;
+      background: #22c55e;
+      border-radius: 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+    .logo svg {
+      width: 32px;
+      height: 32px;
+      fill: #ffffff;
+    }
+    h1 {
+      margin: 0 0 8px 0;
+      font-size: 22px;
+      font-weight: 700;
+    }
+    p {
+      color: #94a3b8;
+      font-size: 14px;
+      margin: 0 0 24px 0;
+      line-height: 1.5;
+    }
+    .qr-container {
+      background: #ffffff;
+      padding: 16px;
+      border-radius: 16px;
+      display: inline-block;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    .qr-container img {
+      width: 260px;
+      height: 260px;
+      display: block;
+    }
+    .steps {
+      text-align: left;
+      background: #0f172a;
+      border-radius: 12px;
+      padding: 16px 20px;
+      font-size: 13px;
+      color: #cbd5e1;
+      margin-bottom: 20px;
+    }
+    .steps ol {
+      margin: 0;
+      padding-left: 20px;
+    }
+    .steps li {
+      margin-bottom: 6px;
+    }
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #38bdf8;
+    }
+    .status.connected {
+      color: #4ade80;
+    }
+    .pulse {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: currentColor;
+      box-shadow: 0 0 10px currentColor;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">
+      <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/></svg>
+    </div>
+    <h1>Link Attendance WhatsApp</h1>
+    <p>Scan this QR code with WhatsApp on your phone to link your attendance notification gateway.</p>
+    
+    <div class="qr-container">
+      <img id="qrImg" src="" alt="WhatsApp QR Code">
+    </div>
+
+    <div class="steps">
+      <ol>
+        <li>Open WhatsApp on your mobile phone</li>
+        <li>Tap <b>Settings</b> or <b>3 dots ⋮</b> &rarr; <b>Linked Devices</b></li>
+        <li>Tap <b>Link a Device</b> and point camera at this QR code</li>
+      </ol>
+    </div>
+
+    <div class="status" id="statusBadge">
+      <span class="pulse"></span>
+      <span id="statusText">Waiting for scan...</span>
+    </div>
+  </div>
+
+  <script>
+    const API_KEY = 'owa_k1_60f66267b2dd72001626163791c844efae04fe844866ce8f62503c4c8e630251';
+    let sessionId = '09b5a66d-822b-401a-afb9-05b30dd7e5f5';
+
+    async function checkStatus() {
+      try {
+        const res = await fetch('/openwa/api/sessions', {
+          headers: { 'X-API-Key': API_KEY }
+        });
+        const data = await res.json();
+        const session = Array.isArray(data) ? data.find(s => s.id === sessionId || s.name === 'attendance-gateway') : null;
+        if (session) {
+          if (session.status === 'ready' || session.status === 'working') {
+            document.getElementById('statusBadge').className = 'status connected';
+            document.getElementById('statusText').innerText = '✅ Connected as ' + (session.phone || 'WhatsApp');
+            document.getElementById('qrImg').style.display = 'none';
+            return;
+          }
+        }
+      } catch (e) {}
+
+      try {
+        const qrRes = await fetch('/openwa/api/sessions/' + sessionId + '/qr', {
+          headers: { 'X-API-Key': API_KEY }
+        });
+        const qrData = await qrRes.json();
+        if (qrData && qrData.qrCode) {
+          document.getElementById('qrImg').src = qrData.qrCode;
+        }
+      } catch (e) {}
+    }
+
+    checkStatus();
+    setInterval(checkStatus, 3000);
+  </script>
+</body>
+</html>
